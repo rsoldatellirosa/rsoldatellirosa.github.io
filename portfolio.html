@@ -237,6 +237,13 @@
 #portfolio-fiel .edu b{ font-size: 15.5px; font-weight: 650; }
 #portfolio-fiel .edu span{ font-size: 14px; color: var(--text-soft); display: block; width: 100%; }
 #portfolio-fiel .edu i{ font-style: normal; font-size: 12.5px; color: var(--text-mute); font-weight: 600; white-space: nowrap; }
+#portfolio-fiel .cert{ display:flex; gap:16px; align-items:flex-start; margin-top:22px; padding-bottom:22px; border-bottom:1px solid var(--border); }
+#portfolio-fiel .cert img{ width:68px; height:68px; flex:none; }
+#portfolio-fiel .cert-body b{ font-size:16px; font-weight:650; display:block; }
+#portfolio-fiel .cert-issuer{ font-size:12.5px; color:var(--text-mute); font-weight:600; margin:2px 0 7px; }
+#portfolio-fiel .cert-body p{ font-size:14px; color:var(--text-soft); margin:0 0 8px; }
+#portfolio-fiel .cert-link{ font-size:13.5px; font-weight:600; color:var(--accent); text-decoration:none; }
+#portfolio-fiel .cert-link:hover{ text-decoration:underline; }
 #portfolio-fiel .langblock{ margin-top: 1.1rem; }
 #portfolio-fiel .langblock-head{ display: flex; align-items: baseline; gap: .6rem; margin-bottom: .9rem; }
 #portfolio-fiel .langblock-head b{ font-size: 15.5px; font-weight: 650; }
@@ -1064,13 +1071,26 @@ html,body{margin:0;background:#111319}
   <!-- ============ FORMAÇÃO ============ -->
   <section id="formacao">
     <div class="sec-head">
-      <h2><span class="lang-pt">Formação &amp; Idiomas</span><span class="lang-en" hidden>Education &amp; Languages</span></h2>
+      <h2><span class="lang-pt">Formação, Certificações &amp; Idiomas</span><span class="lang-en" hidden>Education, Certifications &amp; Languages</span></h2>
     </div>
 
     <div class="edu">
       <b><span class="lang-pt">Bacharelado em Criação Digital</span><span class="lang-en" hidden>Bachelor's degree in Digital Creation</span></b>
       <i>2017 — 2022</i>
       <span>UCS — Universidade de Caxias do Sul</span>
+    </div>
+
+    <div class="cert">
+      <img src="https://images.credly.com/size/220x220/images/505080ad-3731-4b1d-98df-347655a45750/image.png" width="68" height="68" alt="Google Cloud Cybersecurity Certificate" loading="lazy">
+      <div class="cert-body">
+        <b>Google Cloud Cybersecurity Certificate</b>
+        <div class="cert-issuer">Google Cloud · 2026</div>
+        <p>
+          <span class="lang-pt">Programa de segurança em nuvem: análise de ameaças, segurança de rede, SQL e detecção e resposta a incidentes.</span>
+          <span class="lang-en" hidden>Cloud security program: threat analysis, network security, SQL, and incident detection and response.</span>
+        </p>
+        <a class="cert-link" href="https://www.credly.com/badges/40a99978-c4e6-4523-b772-7b85b428e8a6" target="_blank" rel="noopener"><span class="lang-pt">Ver credencial ↗</span><span class="lang-en" hidden>View credential ↗</span></a>
+      </div>
     </div>
     <div class="langblock">
       <div class="langblock-head">
